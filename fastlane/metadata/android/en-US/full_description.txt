@@ -1,0 +1,12 @@
+Fosskit Calendar is a clean, privacy-focused, 100% offline Android calendar built with Jetpack Compose. It is part of the Fosskit open-source suite and requires zero internet permissions, with no ads or trackers.
+
+Features:
+- Month grid with event dot indicators, Week view, Day 24-hour timeline, and Agenda view
+- Horizontal swipe navigation and tap-to-jump Month/Year picker
+- Recurring events (Daily, Weekly, Monthly, Yearly), all-day events, color tags, locations, and notes
+- Local event reminder notifications with automatic reboot rescheduling
+- Instant offline search across titles, locations, and notes
+- Minimalist pure-black OLED home screen widget
+- Pure Black (#000000) OLED theme, Dark theme, Light theme, and 6 accent palettes
+- Customizable first day of week (Sunday/Monday), 12h/24h time format, and optional week numbers
+- Export and import standard .ics (iCalendar) files and full-fidelity .json backups
